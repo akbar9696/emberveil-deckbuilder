@@ -1,8 +1,11 @@
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/akbar9696/emberveil-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/akbar9696/emberveil-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
+Bounty: https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
+
 # Emberveil — a roguelike deckbuilder
 
-![make.fun bounty](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/akbar9696/emberveil-deckbuilder/rank.svg)
-![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/akbar9696/emberveil-deckbuilder/reward.svg)
 
 Built for the make.fun bounty **"Make the best roguelike deckbuilder game"**:
 https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
